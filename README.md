@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # X Smart Light
 
 A desktop voice-control application for three LEDs connected to an Arduino Uno.
@@ -65,3 +66,6 @@ Speech recognition uses Google's online recognition service and requires an inte
 - The app reads Arduino acknowledgements and updates the dashboard from the returned serial messages.
 - Windows must allow microphone access for desktop apps.
 - Close Arduino Serial Monitor before launching the app because only one program can normally use the COM port at a time.
+=======
+# X-Smart-Light
+>>>>>>> 71934c1b5d7ae20b78f919c7a7920128981ad191
