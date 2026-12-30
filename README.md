@@ -6,10 +6,7 @@ A desktop voice-control application for three LEDs connected to an Arduino Uno.
 X Smart Light allows users to control red, green, and white LEDs using voice commands through a Python desktop application.
 
 ## Demo Video
-
 <video src="./video_2026-12-23_23-26-17.mp4" controls width="100%">
-  Your browser does not support video playback.
-</video>
 
 ## Features
 
